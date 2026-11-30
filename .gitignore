@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+coverage/
+*.tsbuildinfo
+
+# Data: raw M5 dataset is large and has its own license — never commit it
+data/raw/
+data/processed/
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+
+# Python (offline forecasting pipeline, stage 2+)
+.venv/
+__pycache__/
+*.pyc
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Logs
+*.log
+pnpm-debug.log*
